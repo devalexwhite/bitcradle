@@ -11,23 +11,36 @@ export default class ProjectPage {
     const link = links(url);
     const game = project.slug === 'palmlatro';
     const device = project.image;
-    const artwork = device
-      ? `<img class="${device.type === 'screen' ? 'screen' : 'device'}" src="${link('/assets/images/' + device.file)}" alt="${escape(device.alt)}"><figcaption>${escape(device.caption)}</figcaption>`
-      : `<img class="project-icon" src="${link('/assets/icons/' + project.slug + '.svg')}" alt="">`;
-    const github = escape(project.github);
-    const actions = project.release
-      ? `<a class="button" href="${escape(project.release.download)}">${icon('download')}Download ${escape(project.name)}</a><a class="text-link" href="${github}">View on GitHub</a>`
-      : `<a class="button" href="${github}">${icon('github')}View on GitHub</a>`;
-    const resources = [...(project.release?.links ?? []), { label: 'Project README', url: project.github + '#readme' }];
-    const gallery = game ? `<section class="gallery"><h2>At the table</h2>
+    const video = project.video;
+    let artwork;
+    if (video) {
+      const source = link('/assets/media/' + video.file);
+      artwork = `<video controls playsinline preload="metadata" width="1920" height="1080" poster="${link('/assets/media/' + video.poster)}" aria-label="${escape(project.name)} demo">
+        <source src="${source}" type="video/mp4"><a href="${source}">Download the demo video</a>
+      </video><figcaption>${escape(video.caption)}</figcaption>`;
+    } else if (device) {
+      artwork = `<img class="device" src="${link('/assets/images/' + device.file)}" alt="${escape(device.alt)}"><figcaption>${escape(device.caption)}</figcaption>`;
+    } else {
+      artwork = `<img class="project-icon" src="${link('/assets/icons/' + project.slug + '.svg')}" alt="">`;
+    }
+    const actions = project.purchase
+      ? `<a class="button" href="${escape(project.purchase)}">Purchase</a>`
+      : `<a class="button" href="${escape(project.github)}">${icon('github')}View on GitHub</a>`;
+    const readme = project.github ? `<a class="text-link" href="${escape(project.github)}#readme">Project README</a>` : '';
+    const screenshots = project.screenshots ? `<section class="gallery screenshot-gallery" aria-labelledby="screenshots-heading"><h2 id="screenshots-heading">Screenshots</h2>
+      <div class="screenshot-grid">${project.screenshots.map(shot => {
+        const image = link(`/assets/images/${project.slug}/${shot.file}`);
+        return `<figure><a href="${image}"><img src="${image}" width="${shot.width}" height="${shot.height}" loading="lazy" alt="${escape(shot.alt)}"></a><figcaption class="figure-caption">${escape(shot.caption)}</figcaption></figure>`;
+      }).join('')}</div></section>` : '';
+    const gameGallery = game ? `<section class="gallery"><h2>At the table</h2>
       <figure class="game-shot"><img src="${link('/assets/images/palmlatro-scoring-device.webp')}" loading="lazy" width="582" height="786" alt="Palmlatro’s scoring screen, with the playing cards across the bottom of a Palm Tungsten T display">
       <figcaption><p>A hand in play</p><span class="figure-caption">Game screenshot in a Tungsten T frame.</span><small>Device photograph from <a href="${photoSource}">Palm Solutions Group</a>.</small></figcaption></figure></section>` : '';
     return shell({ title: project.name + ' · Bitcradle', description: project.description, section: 'Projects', url,
       body: `<article class="project-page"><a class="crumb" href="${link('/')}#projects">All projects</a>
-        <header class="project-mast"><div class="project-intro"><h1>${escape(project.name)}</h1><p>${escape(project.description)}</p>
-        <div class="project-actions">${actions}</div></div>
-        <figure class="project-visual">${artwork}</figure></header>
+        <header class="project-mast${video ? ' project-mast--video' : ''}"><div class="project-intro"><h1>${escape(project.name)}</h1><p>${escape(project.description)}</p>
+        ${actions}</div>
+        <figure class="project-visual${video ? ' project-visual--video' : ''}">${artwork}</figure></header>${screenshots}
         <div class="project-body"><section class="body-copy"><h2>How it works</h2>${project.details.map(item => `<p>${escape(item)}</p>`).join('')}</section>
-        <section class="body-copy"><h2>Get started</h2><p>${escape(project.install)}</p><div class="project-links">${resources.map(({ label, url }) => `<a class="text-link" href="${escape(url)}">${escape(label)}</a>`).join('')}</div></section></div>${gallery}</article>` });
+        <section class="body-copy"><h2>Get started</h2><p>${escape(project.install)}</p>${readme}</section></div>${gameGallery}</article>` });
   }
 }

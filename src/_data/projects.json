@@ -8,27 +8,57 @@
       "Choose from five color themes and keep your place with typewriter scrolling. The editor supports high-resolution screens, portrait and landscape layouts, and the Dynamic Input Area on compatible handhelds.",
       "Keep notes in a Palm database or save .md files to an expansion card. You can import and export Memo Pad entries and add your own words to the spellcheck dictionary."
     ],
-    "install": "Install PalmMarkdown.prc with HotSync. For English spellcheck, install PalmMarkdown-English.pdb in internal memory too. The trial lasts 72 hours, after which you’ll need a license key.",
-    "github": "https://github.com/devalexwhite/palm-markdown",
-    "release": {
-      "download": "https://github.com/devalexwhite/palm-markdown/releases/latest/download/PalmMarkdown.prc",
-      "links": [
-        {
-          "label": "English dictionary (.pdb)",
-          "url": "https://github.com/devalexwhite/palm-markdown/releases/latest/download/PalmMarkdown-English.pdb"
-        },
-        {
-          "label": "Release notes",
-          "url": "https://github.com/devalexwhite/palm-markdown/releases/latest"
-        }
-      ]
+    "install": "Install PalmMarkdown.prc with HotSync. For English spellcheck, install the included PalmMarkdown-English.pdb in internal memory. After the 72-hour trial, enter your license key to keep using Palm Markdown.",
+    "purchase": "https://alexwhite.gumroad.com/l/palm-markdown",
+    "video": {
+      "file": "palm-markdown.mp4",
+      "poster": "palm-markdown-poster.webp",
+      "caption": "30-second demo · Palm Tungsten T3"
     },
-    "image": {
-      "file": "palm-markdown-editor.png",
-      "type": "screen",
-      "alt": "The Palm Markdown welcome note with formatted headings, a list, and a formatting toolbar",
-      "caption": "Welcome.md · Markdown editor"
-    }
+    "screenshots": [
+      {
+        "file": "editor.png",
+        "width": 640,
+        "height": 960,
+        "alt": "Welcome note with rendered headings, bold text, lists, and a formatting toolbar",
+        "caption": "Live Markdown editor"
+      },
+      {
+        "file": "focus.png",
+        "width": 640,
+        "height": 960,
+        "alt": "The active text is centered and the surrounding text is dimmed, with TW and Hem selected",
+        "caption": "Typewriter and Hemingway modes"
+      },
+      {
+        "file": "spellcheck.png",
+        "width": 640,
+        "height": 960,
+        "alt": "Spelling Suggestions dialog with six matches and an Add to Dict button",
+        "caption": "Offline spell check"
+      },
+      {
+        "file": "sepia.png",
+        "width": 640,
+        "height": 960,
+        "alt": "The Quick Guide note with brown headings and bullets and a muted gold divider",
+        "caption": "Sepia theme"
+      },
+      {
+        "file": "browser.png",
+        "width": 640,
+        "height": 960,
+        "alt": "Internal storage with Journal and Projects folders and two Markdown notes",
+        "caption": "Document browser"
+      },
+      {
+        "file": "landscape.png",
+        "width": 960,
+        "height": 640,
+        "alt": "The welcome note in a wider editor with the formatting toolbar along the bottom",
+        "caption": "Landscape mode"
+      }
+    ]
   },
   {
     "slug": "palmlatro",

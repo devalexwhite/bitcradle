@@ -5,7 +5,9 @@ export default class Home {
   data() { return { permalink: 'index.html' }; }
   render({ projects, posts }) {
     const catalog = projects.map(project => `<a class="project-link" href="${link('/projects/' + project.slug + '/')}">
-      <div class="app-art"><img width="116" height="84" src="${link('/assets/icons/' + project.slug + '.svg')}" alt=""></div>
+      <div class="app-art">${project.video
+        ? `<img class="app-cover" width="1280" height="720" src="${link('/assets/media/' + project.video.poster)}" alt="">`
+        : `<img width="116" height="84" src="${link('/assets/icons/' + project.slug + '.svg')}" alt="">`}</div>
       <h3>${escape(project.name)}</h3><p>${escape(project.short)}</p>
     </a>`).join('');
     return shell({
