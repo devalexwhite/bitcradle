@@ -62,7 +62,6 @@ nav a:hover,.profiles a:hover,.footer-inner a:hover{text-decoration:underline;te
 .project-link+.project-link{border-left:1px solid #b4b7a8}
 .app-art{height:4.8rem;display:flex;align-items:center;margin:0 0 1.05rem}
 .app-art img{width:6rem;height:auto;image-rendering:pixelated;transition:transform .15s}
-.app-art .app-cover{width:8.25rem;image-rendering:auto;border:1px solid var(--line);box-shadow:2px 2px 0 #c1c3b5}
 .project-link h3{font-size:1.35rem;letter-spacing:-.035em;font-weight:600;line-height:1.25;margin-bottom:.5rem}
 .project-link p{font-size:1.03rem;line-height:1.48;color:var(--graphite)}
 .project-link:hover,.project-link:focus-visible{background:#e9ecda}
@@ -129,7 +128,6 @@ footer{border-top:1px solid #929684;background:#e8e9de}
   .catalog,.journal{margin-top:2.1rem}.section-title{gap:.9rem;margin-bottom:.95rem}
   .project-link{padding:1rem .85rem 1.15rem}.project-link h3{font-size:1.18rem}.project-link p{font-size:1rem}
   .app-art{height:3.8rem}.app-art img{width:4.75rem}
-  .app-art .app-cover{width:6.65rem}
   .entries a{grid-template-columns:1fr;gap:.5rem;padding:1.1rem 0}
   .footer-inner{align-items:flex-start;flex-direction:column}.footer-inner>div{gap:1rem}
   .project-mast,.project-body{grid-template-columns:1fr}.project-intro{padding:1.5rem 0}.project-visual{min-height:12rem;border-inline:0}.project-visual .device{height:15rem}.project-visual .project-icon{max-width:9rem}
