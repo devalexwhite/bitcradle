@@ -92,13 +92,6 @@
         "caption": "Blind selection"
       },
       {
-        "file": "hand-dealt.png",
-        "width": 640,
-        "height": 960,
-        "alt": "Eight-card hand dealt across the emerald felt table with the score and round HUD on the left sidebar",
-        "caption": "Hand dealt on the table"
-      },
-      {
         "file": "hand-selected.png",
         "width": 640,
         "height": 960,
@@ -111,6 +104,13 @@
         "height": 960,
         "alt": "Played hand scoring cascade on the felt table tallying chips and multiplier",
         "caption": "Scoring cascade"
+      },
+      {
+        "file": "shop.png",
+        "width": 640,
+        "height": 960,
+        "alt": "The Shop screen offering Jokers, Mars and Tarot cards, a Wasteful voucher, and a Reroll button",
+        "caption": "The shop"
       },
       {
         "file": "run-info-hands.png",
