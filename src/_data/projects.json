@@ -71,11 +71,55 @@
     ],
     "install": "Build Palmlatro.prc using the instructions on GitHub. Add it to the J-Pilot install queue, run HotSync, and open Palmlatro from the launcher.",
     "github": "https://github.com/devalexwhite/Palmlatro",
-    "image": {
-      "file": "palmlatro-device.webp",
-      "alt": "Palmlatro title screen framed in a Palm Tungsten T",
-      "caption": "Palmlatro · Tungsten T"
-    }
+    "video": {
+      "file": "palmlatro.mp4",
+      "poster": "palmlatro-poster.webp",
+      "caption": "15-second demo · Palm Tungsten T3"
+    },
+    "screenshots": [
+      {
+        "file": "title-menu.png",
+        "width": 640,
+        "height": 960,
+        "alt": "Palmlatro title menu with the logo over a crimson and cobalt vortex, Joker, Ace, and Queen cards, and Play and Options buttons",
+        "caption": "Title menu"
+      },
+      {
+        "file": "blind-select.png",
+        "width": 640,
+        "height": 960,
+        "alt": "Blind selection screen showing Small Blind, Big Blind, and Boss Blind with score targets and rewards",
+        "caption": "Blind selection"
+      },
+      {
+        "file": "hand-selected.png",
+        "width": 640,
+        "height": 960,
+        "alt": "Five-card hand selected with Pair Lv.1 and a 10 x 2 score preview ready to play",
+        "caption": "Selected hand preview"
+      },
+      {
+        "file": "scoring-cascade.png",
+        "width": 640,
+        "height": 960,
+        "alt": "Played hand scoring cascade on the felt table tallying chips and multiplier",
+        "caption": "Scoring cascade"
+      },
+      {
+        "file": "shop.png",
+        "width": 640,
+        "height": 960,
+        "alt": "The Shop screen offering a Joker, a Neptune Planet card, a Tarot card, a 25% off voucher, and a Reroll button",
+        "caption": "The shop"
+      },
+      {
+        "file": "run-info-hands.png",
+        "width": 640,
+        "height": 960,
+        "alt": "Run Info modal listing all twelve poker hand levels with base Chips and Mult values",
+        "caption": "Run info and poker hands"
+      }
+    ]
   },
   {
     "slug": "versamail",
