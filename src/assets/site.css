@@ -57,7 +57,7 @@ nav a:hover,.profiles a:hover,.footer-inner a:hover{text-decoration:underline;te
 .section-title h2,.subheading{font-size:clamp(1.65rem,2.5vw,2.15rem)}
 .section-title .rule{height:4px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);flex:1}
 .section-title>.icon{color:var(--graphite);width:1.15rem;height:1.15rem}
-.project-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid #888d7e;background:#f8f7ef;box-shadow:2px 2px 0 #c1c3b5}
+.project-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border:1px solid #888d7e;background:#f8f7ef;box-shadow:2px 2px 0 #c1c3b5}
 .project-link{min-width:0;display:block;position:relative;padding:1.45rem clamp(1rem,1.7vw,1.6rem) 1.65rem;text-decoration:none}
 .project-link+.project-link{border-left:1px solid #b4b7a8}
 .app-art{height:4.8rem;display:flex;align-items:center;margin:0 0 1.05rem}
@@ -92,9 +92,11 @@ footer{border-top:1px solid #929684;background:#e8e9de}
 .project-mast{margin:1.5rem 0 2.4rem;display:grid;grid-template-columns:1.2fr 1fr;border-block:1px solid var(--line);align-items:stretch}
 .project-intro{align-self:center;padding:2.6rem 2rem 2.6rem 0}
 .project-intro p{font-size:1.25rem;max-width:34rem;margin:1.2rem 0 1.6rem}
+.project-actions,.project-links{display:flex;align-items:center;gap:.7rem 1.3rem;flex-wrap:wrap}
 .project-visual{min-height:16.5rem;background:#d4deba url("brand/lcd-field.png") right center/auto 100% no-repeat;display:grid;place-items:center;position:relative;overflow:hidden;border-inline:1px solid var(--line)}
 .project-visual .project-icon{width:50%;max-width:13rem;image-rendering:pixelated}
 .project-visual .device{height:19rem;width:100%;object-fit:contain;transform:rotate(6deg);margin-block:1rem;filter:drop-shadow(5px 7px 3px #34402a33)}
+.project-visual .screen{height:19rem;width:auto;margin:1rem 0 .4rem;border:2px solid var(--ink);box-shadow:4px 4px 0 #34402a42}
 .project-body{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(2rem,7vw,7rem)}
 .body-copy h2,.gallery h2{font-size:1.5rem;margin-bottom:.85rem}
 .body-copy p{font-size:1.075rem}
@@ -104,7 +106,8 @@ footer{border-top:1px solid #929684;background:#e8e9de}
   .mast-inner{gap:1.4rem}nav{gap:1.2rem}.profiles{padding-left:1rem;gap:1rem}
   .hero{grid-template-columns:58% 42%;min-height:22.2rem}.hero-copy{padding-left:1.65rem}.hero h1{font-size:clamp(2rem,4.15vw,2.4rem)}.hero-actions{gap:1.1rem}
   .project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .project-link:nth-child(3){border-left:0}.project-link:nth-child(n+3){border-top:1px solid #b4b7a8}.app-art{margin-bottom:.65rem}
+  .project-link:nth-child(odd){border-left:0}.project-link:nth-child(n+3){border-top:1px solid #b4b7a8}.app-art{margin-bottom:.65rem}
+  .project-link:last-child:nth-child(odd){grid-column:1/-1}
 }
 @media(max-width:640px){
   .wrap{width:calc(100% - 2rem)}.mast-inner{min-height:auto;flex-wrap:wrap;gap:0;justify-content:space-between;padding-top:.85rem}
@@ -120,7 +123,7 @@ footer{border-top:1px solid #929684;background:#e8e9de}
   .app-art{height:3.8rem}.app-art img{width:4.75rem}
   .entries a{grid-template-columns:1fr;gap:.5rem;padding:1.1rem 0}
   .footer-inner{align-items:flex-start;flex-direction:column}.footer-inner>div{gap:1rem}
-  .project-mast,.project-body{grid-template-columns:1fr}.project-intro{padding:1.5rem 0}.project-visual{min-height:12rem;border-inline:0}.project-visual .device{height:15rem}.project-visual .project-icon{max-width:9rem}
+  .project-mast,.project-body{grid-template-columns:1fr}.project-intro{padding:1.5rem 0}.project-visual{min-height:12rem;border-inline:0}.project-visual .device,.project-visual .screen{height:15rem}.project-visual .project-icon{max-width:9rem}
   .listing,.article,.project-page{margin-block:1.7rem 3rem}.project-body{gap:.8rem}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}

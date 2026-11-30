@@ -1,5 +1,36 @@
 [
   {
+    "slug": "palm-markdown",
+    "name": "Palm Markdown",
+    "short": "Write and edit Markdown on Palm OS 5.",
+    "description": "A Markdown writer for Palm OS 5 handhelds. Switch between plain text and formatted Markdown as you write.",
+    "details": [
+      "Choose from five color themes and keep your place with typewriter scrolling. The editor supports high-resolution screens, portrait and landscape layouts, and the Dynamic Input Area on compatible handhelds.",
+      "Keep notes in a Palm database or save .md files to an expansion card. You can import and export Memo Pad entries and add your own words to the spellcheck dictionary."
+    ],
+    "install": "Install PalmMarkdown.prc with HotSync. For English spellcheck, install PalmMarkdown-English.pdb in internal memory too. The trial lasts 72 hours, after which you’ll need a license key.",
+    "github": "https://github.com/devalexwhite/palm-markdown",
+    "release": {
+      "download": "https://github.com/devalexwhite/palm-markdown/releases/latest/download/PalmMarkdown.prc",
+      "links": [
+        {
+          "label": "English dictionary (.pdb)",
+          "url": "https://github.com/devalexwhite/palm-markdown/releases/latest/download/PalmMarkdown-English.pdb"
+        },
+        {
+          "label": "Release notes",
+          "url": "https://github.com/devalexwhite/palm-markdown/releases/latest"
+        }
+      ]
+    },
+    "image": {
+      "file": "palm-markdown-editor.png",
+      "type": "screen",
+      "alt": "The Palm Markdown welcome note with formatted headings, a list, and a formatting toolbar",
+      "caption": "Welcome.md · Markdown editor"
+    }
+  },
+  {
     "slug": "palmlatro",
     "name": "Palmlatro",
     "short": "A Balatro-inspired poker roguelike for color Palm handhelds.",
