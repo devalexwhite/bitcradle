@@ -23,9 +23,15 @@ export default class ProjectPage {
     } else {
       artwork = `<img class="project-icon" src="${link('/assets/icons/' + project.slug + '.svg')}" alt="">`;
     }
-    const actions = project.purchase
-      ? `<a class="button" href="${escape(project.purchase)}">Purchase</a>`
-      : `<a class="button" href="${escape(project.github)}">${icon('github')}View on GitHub</a>`;
+    let actions;
+    if (project.download) {
+      const repo = project.github ? `<a class="text-link" href="${escape(project.github)}">${icon('github')} View on GitHub</a>` : '';
+      actions = `<div class="hero-actions"><a class="button" href="${escape(project.download)}">Download</a>${repo}</div>`;
+    } else if (project.purchase) {
+      actions = `<a class="button" href="${escape(project.purchase)}">Purchase</a>`;
+    } else {
+      actions = `<a class="button" href="${escape(project.github)}">${icon('github')}View on GitHub</a>`;
+    }
     const readme = project.github ? `<a class="text-link" href="${escape(project.github)}#readme">Project README</a>` : '';
     const screenshots = project.screenshots ? `<section class="gallery screenshot-gallery" aria-labelledby="screenshots-heading"><h2 id="screenshots-heading">Screenshots</h2>
       <div class="screenshot-grid">${project.screenshots.map(shot => {
