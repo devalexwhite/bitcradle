@@ -69,7 +69,8 @@
       "Tap up to five cards to play a hand. Each blind gives you a score to beat and a limited number of hands to get there. Spend your winnings in the shop between rounds.",
       "The game fits a 320 × 320 screen and supports the five-way navigator. It has been tested in PumpkinOS on Linux. Individual handheld models are still being checked."
     ],
-    "install": "Build Palmlatro.prc using the instructions on GitHub. Add it to the J-Pilot install queue, run HotSync, and open Palmlatro from the launcher.",
+    "install": "Download Palmlatro.prc, add it to the J-Pilot install queue, and run HotSync. Open Palmlatro from the launcher.",
+    "download": "https://github.com/devalexwhite/Palmlatro/releases/latest/download/Palmlatro.prc",
     "github": "https://github.com/devalexwhite/Palmlatro",
     "video": {
       "file": "palmlatro.mp4",
